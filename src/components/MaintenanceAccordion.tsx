@@ -60,7 +60,7 @@ export function MaintenanceAccordion() {
 				</AccordionTrigger>
 				<AccordionContent className="text-base">
 					<p className="text-slate-600 leading-relaxed mb-4">
-						At Moboil, we use full-synthetic oil for every oil change. Here's why it matters:
+						We use full-synthetic oil (API SP Certified) for every oil change. Here's why it matters:
 					</p>
 					<ul className="list-disc list-inside space-y-2 text-slate-600 ml-2">
 						<li><strong>Better Heat Resistance:</strong> Synthetic oil handles high temperatures far better than conventional oil — especially important in Florida's heat.</li>

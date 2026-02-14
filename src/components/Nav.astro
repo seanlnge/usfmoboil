@@ -6,20 +6,20 @@ const { current = "" } = Astro.props;
   <!-- Logo (Left) -->
   <a href="/" class="flex items-center gap-0 transition duration-500 hover:opacity-80">
     <img src="/media/logo.png" alt="Moboil" class="rounded-full w-12 h-12 object-cover" />
-    <p class="text-xl font-semibold font-header text-orange-400">Moboil</p>
+    <p class="text-xl font-semibold font-header text-emerald-400">Moboil</p>
   </a>
 
   <!-- Links (Right) -->
   <div class="flex items-center gap-4 lg:gap-8">
     <div class="hidden md:flex items-center gap-6 lg:gap-8 text-sm font-medium">
-      <a class={`hover:text-orange-400 transition-colors ${current === "home" ? "text-white" : ""}`} href="/">Home</a>
-      <a class={`hover:text-orange-400 transition-colors ${current === "about" ? "text-white" : ""}`} href="/about">About Us</a>
-      <a class={`hover:text-orange-400 transition-colors ${current === "maintenance" ? "text-white" : ""}`} href="/maintenance-tips">Maintenance Tips</a>
-      <a class={`hover:text-orange-400 transition-colors ${current === "contact" ? "text-white" : ""}`} href="/contact">Contact</a>
+      <a class={`hover:text-emerald-400 transition-colors ${current === "home" ? "text-white" : ""}`} href="/">Home</a>
+      <a class={`hover:text-emerald-400 transition-colors ${current === "about" ? "text-white" : ""}`} href="/about">About Us</a>
+      <a class={`hover:text-emerald-400 transition-colors ${current === "maintenance" ? "text-white" : ""}`} href="/maintenance-tips">Maintenance Tips</a>
+      <a class={`hover:text-emerald-400 transition-colors ${current === "contact" ? "text-white" : ""}`} href="/contact">Contact</a>
     </div>
     
     <!-- Book Now Button -->
-    <a class="bg-orange-500 hover:bg-orange-600 text-white px-5 py-2.5 rounded-full font-semibold text-sm transition-all shadow-lg hover:shadow-orange-500/20 transform hover:-translate-y-0.5" href="/booking">
+    <a class="bg-emerald-600 hover:bg-emerald-500 text-white px-5 py-2.5 rounded-full font-semibold text-sm transition-all shadow-lg hover:shadow-emerald-500/20 transform hover:-translate-y-0.5" href="/booking">
       Book Now
     </a>
 
@@ -51,7 +51,7 @@ const { current = "" } = Astro.props;
   <div class="flex items-center justify-between px-6 h-20 border-b border-white/10">
     <a href="/" class="flex items-center gap-0">
       <img src="/media/logo.png" alt="Moboil" class="rounded-full w-10 h-10 object-cover" />
-      <span class="text-lg font-semibold font-header text-orange-400">Moboil</span>
+      <span class="text-lg font-semibold font-header text-emerald-400">Moboil</span>
     </a>
     <button
       id="mobile-menu-close"
@@ -66,16 +66,16 @@ const { current = "" } = Astro.props;
 
   <!-- Drawer Links -->
   <nav class="flex flex-col px-6 py-6 gap-1 text-sm font-medium font-header text-slate-300">
-    <a class={`px-4 py-3 rounded-lg transition-colors ${current === "home" ? "text-orange-400 bg-orange-400/10" : "text-slate-300 hover:text-white hover:bg-white/5"}`} href="/">Home</a>
-    <a class={`px-4 py-3 rounded-lg transition-colors ${current === "about" ? "text-orange-400 bg-orange-400/10" : "text-slate-300 hover:text-white hover:bg-white/5"}`} href="/about">About Us</a>
-    <a class={`px-4 py-3 rounded-lg transition-colors ${current === "maintenance" ? "text-orange-400 bg-orange-400/10" : "text-slate-300 hover:text-white hover:bg-white/5"}`} href="/maintenance-tips">Maintenance Tips</a>
-    <a class={`px-4 py-3 rounded-lg transition-colors ${current === "contact" ? "text-orange-400 bg-orange-400/10" : "text-slate-300 hover:text-white hover:bg-white/5"}`} href="/contact">Contact</a>
+    <a class={`px-4 py-3 rounded-lg transition-colors ${current === "home" ? "text-emerald-400 bg-emerald-400/10" : "text-slate-300 hover:text-white hover:bg-white/5"}`} href="/">Home</a>
+    <a class={`px-4 py-3 rounded-lg transition-colors ${current === "about" ? "text-emerald-400 bg-emerald-400/10" : "text-slate-300 hover:text-white hover:bg-white/5"}`} href="/about">About Us</a>
+    <a class={`px-4 py-3 rounded-lg transition-colors ${current === "maintenance" ? "text-emerald-400 bg-emerald-400/10" : "text-slate-300 hover:text-white hover:bg-white/5"}`} href="/maintenance-tips">Maintenance Tips</a>
+    <a class={`px-4 py-3 rounded-lg transition-colors ${current === "contact" ? "text-emerald-400 bg-emerald-400/10" : "text-slate-300 hover:text-white hover:bg-white/5"}`} href="/contact">Contact</a>
   </nav>
 
   <!-- Drawer CTA -->
   <div class="mt-auto px-6 pb-8">
     <a
-      class="block w-full text-center bg-orange-500 hover:bg-orange-400 text-white px-5 py-3 rounded-full font-semibold text-sm transition-all"
+      class="block w-full text-center bg-emerald-600 hover:bg-emerald-500 text-white px-5 py-3 rounded-full font-semibold text-sm transition-all"
       href="/booking"
     >
       Book Now

@@ -2,32 +2,32 @@
 import SiteLayout from "../components/SiteLayout.astro";
 import { Button } from "../components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "../components/ui/card";
-import { ArrowRight, MapPin, Wrench, Car, ShieldCheck } from "lucide-react";
+import { ArrowRight, MapPin, Wrench, Car, ShieldCheck, Clock, Timer } from "lucide-react";
 import { FaqAccordion } from "../components/FaqAccordion";
 import { FlickeringGrid } from "~/components/aesthetic/flickering-grid";
 ---
 
-<SiteLayout title="Moboil - Mobile Oil Changes" description="Moboil is a mobile oil change service in the Tampa area. We come to your car. $87 flat rate, done in under 60 minutes." current="home">
+<SiteLayout title="Moboil - Oil Changes Near Campus" description="The easiest way to maintain your car. Oil changes near campus for $87, done in under 30 minutes. Full-synthetic oil, OEM filters, fully insured." current="home">
 	<section class="relative w-full min-h-[80vh] flex items-center justify-center overflow-hidden">
-		<img src="/media/oil.webp" alt="Oil change service in progress" class="absolute inset-0 w-full h-full object-cover" />
+		<img src="/media/oil.webp" alt="Oil change service" class="absolute inset-0 w-full h-full object-cover" />
 		<div class="absolute inset-0 bg-linear-to-r from-black/90 to-black/55"></div>
 
 		<div class="relative z-10 w-full max-w-7xl mx-auto px-6 pt-32 pb-20 flex flex-row gap-12 items-center">
 			<div class="flex flex-col items-start text-left flex-2/3">
 				<div class="font-extrabold font-header text-6xl md:text-7xl mb-4 leading-tight">
-					<h1 class="text-m-white">Oil changes made <span class="text-orange-400">effortless.</span></h1>
+					<h1 class="text-m-white">Oil changes near <span class="text-emerald-400">campus.</span></h1>
 				</div>
 
 				<p class="font-header text-lg md:text-xl text-slate-200 mt-6 mb-8 tracking-wide max-w-xl">
-					Mobile oil changes anywhere in Tampa, FL
+					Built around your schedule. Done in under 30 minutes.
 				</p>
 
 				<!-- Mobile-only CTA -->
 				<div class="flex md:hidden flex-col sm:flex-row items-start gap-4">
-					<a href="/booking" class="bg-orange-500 hover:bg-orange-400 text-white px-8 py-3.5 rounded-full font-semibold text-base transition-all shadow-lg hover:shadow-orange-500/20 flex items-center gap-2">
+					<a href="/booking" class="bg-emerald-600 hover:bg-emerald-500 text-white px-8 py-3.5 rounded-full font-semibold text-base transition-all shadow-lg hover:shadow-emerald-500/20 flex items-center gap-2">
 						Book Now — $87 <ArrowRight className="w-4 h-4" />
 					</a>
-					<p class="text-slate-400 text-sm">Full-synthetic oil · Done in 60 min</p>
+					<p class="text-slate-400 text-sm">Full-synthetic oil · Under 30 min</p>
 				</div>
 			</div>
 
@@ -42,20 +42,20 @@ import { FlickeringGrid } from "~/components/aesthetic/flickering-grid";
 					<CardContent className="flex flex-col gap-6 pt-6">
 						<ul class="space-y-3 text-slate-200 text-base">
 							<li class="flex items-center gap-3">
-								<ShieldCheck className="w-5 h-5 text-orange-400 shrink-0" />
+								<ShieldCheck className="w-5 h-5 text-emerald-400 shrink-0" />
 								<span>Full-synthetic oil included</span>
 							</li>
 						<li class="flex items-center gap-3">
-							<MapPin className="w-5 h-5 text-orange-400 shrink-0" />
-							<span>We come to your location</span>
+							<MapPin className="w-5 h-5 text-emerald-400 shrink-0" />
+							<span>Minutes from where you live</span>
 						</li>
 						<li class="flex items-center gap-3">
-							<ShieldCheck className="w-5 h-5 text-orange-400 shrink-0" />
-							<span>Fully insured service</span>
+							<Timer className="w-5 h-5 text-emerald-400 shrink-0" />
+							<span>Done in under 30 minutes</span>
 						</li>
 					</ul>
 						<a href="/booking" class="w-full">
-							<Button className="w-full bg-orange-500 text-white tracking-wide font-semibold hover:bg-orange-400 duration-300 h-12 text-lg">
+							<Button className="w-full bg-emerald-600 text-white tracking-wide font-semibold hover:bg-emerald-500 duration-300 h-12 text-lg">
 								Book Now <ArrowRight className="w-5 h-5 ml-2" />
 							</Button>
 						</a>
@@ -69,35 +69,35 @@ import { FlickeringGrid } from "~/components/aesthetic/flickering-grid";
 	<section class="z-30 bg-m-black relative py-24 md:py-32 px-6 md:px-12 xl:px-16 text-m-white">
 		<div class="max-w-5xl mx-auto">
 			<div class="space-y-6 text-center mb-16">
-				<p class="uppercase tracking-[0.35em] text-xs font-semibold text-orange-400/80">How It Works</p>
+				<p class="uppercase tracking-[0.35em] text-xs font-semibold text-emerald-400/80">How It Works</p>
 				<h2 class="font-header text-3xl md:text-4xl xl:text-5xl font-semibold text-m-white">
-					No more driving to a shop.
+					Between classes? Get your oil changed.
 				</h2>
 				<p class="text-base md:text-lg text-slate-300 leading-relaxed max-w-2xl mx-auto">
-					We bring the oil change to wherever your car is parked, whether it's your driveway, parking lot, or campus.
+					We set up near campus so you can get your oil changed without rearranging your entire day. Just book a time and we handle the rest.
 				</p>
 			</div>
 			<div class="grid gap-8 md:grid-cols-3">
 				<div class="flex flex-col items-center text-center gap-4 p-6">
-					<div class="w-16 h-16 rounded-full bg-orange-500/20 flex items-center justify-center">
-						<Car className="w-8 h-8 text-orange-400" />
+					<div class="w-16 h-16 rounded-full bg-emerald-600/20 flex items-center justify-center">
+						<Car className="w-8 h-8 text-emerald-400" />
 					</div>
 					<h3 class="text-xl font-semibold font-header">1. Book Online</h3>
-					<p class="text-slate-400 text-sm leading-relaxed">Pick a date and time that works for you. Tell us about your vehicle and where it's parked.</p>
+					<p class="text-slate-400 text-sm leading-relaxed">Pick a time between classes, after a lecture, whenever works. Tell us about your car.</p>
 				</div>
 				<div class="flex flex-col items-center text-center gap-4 p-6">
-					<div class="w-16 h-16 rounded-full bg-orange-500/20 flex items-center justify-center">
-						<Wrench className="w-8 h-8 text-orange-400" />
+					<div class="w-16 h-16 rounded-full bg-emerald-600/20 flex items-center justify-center">
+						<Wrench className="w-8 h-8 text-emerald-400" />
 					</div>
-					<h3 class="text-xl font-semibold font-header">2. We Come to You</h3>
-					<p class="text-slate-400 text-sm leading-relaxed">Our technician arrives at your location with everything needed. You don't have to do anything.</p>
+					<h3 class="text-xl font-semibold font-header">2. Drop Off Nearby</h3>
+					<p class="text-slate-400 text-sm leading-relaxed">We service your car at a location within 5 minutes of where you live. Quick drive, quick drop.</p>
 				</div>
 				<div class="flex flex-col items-center text-center gap-4 p-6">
-					<div class="w-16 h-16 rounded-full bg-orange-500/20 flex items-center justify-center">
-						<ShieldCheck className="w-8 h-8 text-orange-400" />
+					<div class="w-16 h-16 rounded-full bg-emerald-600/20 flex items-center justify-center">
+						<ShieldCheck className="w-8 h-8 text-emerald-400" />
 					</div>
-					<h3 class="text-xl font-semibold font-header">3. Done in 60 Min</h3>
-					<p class="text-slate-400 text-sm leading-relaxed">We complete your oil change quickly and cleanly. Pay the flat $87 rate — no hidden fees.</p>
+					<h3 class="text-xl font-semibold font-header">3. Done in 20 Min</h3>
+					<p class="text-slate-400 text-sm leading-relaxed">We get it done fast. Pay the flat $87 rate when we're finished — no hidden fees, ever.</p>
 				</div>
 			</div>
 		</div>
@@ -111,22 +111,22 @@ import { FlickeringGrid } from "~/components/aesthetic/flickering-grid";
 				className="z-0 absolute inset-0 size-full w-full h-full"
 				squareSize={4}
 				gridGap={6}
-				color="#cba"
-				maxOpacity={0.3}
+				color="#6b9"
+				maxOpacity={0.25}
 				flickerChance={0.3}
 			/>
 		</div>
 		<div class="relative z-10 px-6 md:px-12 xl:px-16 py-24 md:py-32">
 			<div class="max-w-4xl mx-auto text-center">
 				<div class="space-y-4 mb-12">
-					<p class="uppercase tracking-[0.35em] text-xs font-semibold text-orange-400/80">
+					<p class="uppercase tracking-[0.35em] text-xs font-semibold text-emerald-600/80">
 						Simple Pricing
 					</p>
 					<h2 class="font-header text-3xl md:text-4xl xl:text-5xl text-m-black font-semibold">
-						One price. No surprises.
+						Cheaper than Jiffy Lube. Way more convenient.
 					</h2>
 					<p class="text-base md:text-lg text-slate-800 leading-relaxed max-w-2xl mx-auto">
-						Every oil change is <strong class="text-orange-400">$87</strong> — that includes oil, a new filter, and the convenience of us coming directly to you. No upsells, no hidden charges.
+						Every oil change is <strong class="text-emerald-600">$87</strong> — that includes full-synthetic oil, a new OEM-rated filter, and a service location minutes from where you live. No upsells, no hidden charges.
 					</p>
 				</div>
 				<div class="bg-white border border-slate-200 shadow-xl rounded-3xl max-w-5xl mx-auto mb-12 grid md:grid-cols-2 overflow-hidden">
@@ -137,34 +137,34 @@ import { FlickeringGrid } from "~/components/aesthetic/flickering-grid";
 					<div class="p-10 md:p-16 flex flex-col justify-center bg-white">
 						<ul class="space-y-5 text-left text-slate-700 text-base">
 							<li class="flex items-center gap-3">
-								<ShieldCheck className="w-5 h-5 text-orange-400 shrink-0" />
+								<ShieldCheck className="w-5 h-5 text-emerald-500 shrink-0" />
 								<span>Full-synthetic oil (API SP Certified)</span>
 							</li>
 							<li class="flex items-center gap-3">
-								<ShieldCheck className="w-5 h-5 text-orange-400 shrink-0" />
-								<span>New oil filter included</span>
+								<ShieldCheck className="w-5 h-5 text-emerald-500 shrink-0" />
+								<span>OEM-rated oil filter included</span>
 							</li>
 							<li class="flex items-center gap-3">
-								<ShieldCheck className="w-5 h-5 text-orange-400 shrink-0" />
-								<span>We come to your location</span>
+								<ShieldCheck className="w-5 h-5 text-emerald-500 shrink-0" />
+								<span>Service location near campus</span>
 							</li>
 							<li class="flex items-center gap-3">
-								<ShieldCheck className="w-5 h-5 text-orange-400 shrink-0" />
-								<span>Done in under 60 minutes</span>
+								<ShieldCheck className="w-5 h-5 text-emerald-500 shrink-0" />
+								<span>Done in under 30 minutes</span>
 							</li>
 						<li class="flex items-center gap-3">
-							<ShieldCheck className="w-5 h-5 text-orange-400 shrink-0" />
+							<ShieldCheck className="w-5 h-5 text-emerald-500 shrink-0" />
 							<span>No hidden fees or upsells</span>
 						</li>
 						<li class="flex items-center gap-3">
-							<ShieldCheck className="w-5 h-5 text-orange-400 shrink-0" />
+							<ShieldCheck className="w-5 h-5 text-emerald-500 shrink-0" />
 							<span>Fully insured for your peace of mind</span>
 						</li>
 						</ul>
 					</div>
 				</div>
 				<a href="/booking">
-					<Button className="bg-orange-500 text-white tracking-wide font-semibold w-64 hover:bg-orange-400 duration-300 text-base h-12">
+					<Button className="bg-emerald-600 text-white tracking-wide font-semibold w-64 hover:bg-emerald-500 duration-300 text-base h-12">
 						Book Your Oil Change <ArrowRight className="w-4 h-4" />
 					</Button>
 				</a>
@@ -176,7 +176,7 @@ import { FlickeringGrid } from "~/components/aesthetic/flickering-grid";
 	<section class="z-30 bg-m-black relative py-24 md:py-32 px-6 md:px-12 xl:px-16 text-m-white border-t border-white/10">
 		<div class="max-w-3xl mx-auto">
 			<div class="space-y-6 text-center mb-16">
-				<p class="uppercase tracking-[0.35em] text-xs font-semibold text-orange-400/80">FAQ</p>
+				<p class="uppercase tracking-[0.35em] text-xs font-semibold text-emerald-400/80">FAQ</p>
 				<h2 class="font-header text-3xl md:text-4xl xl:text-5xl font-semibold text-m-white">
 					Frequently Asked Questions
 				</h2>

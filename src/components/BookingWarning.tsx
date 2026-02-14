@@ -109,9 +109,10 @@ export default function BookingWarning() {
       setCancelled(true);
       setDialogOpen(false);
       setSuccessDialogOpen(true);
-    } catch (err: any) {
+    } catch (err: unknown) {
+      const errorObj = err as { message?: string };
       console.error("Error cancelling booking:", err);
-      const message = err?.message || "Failed to cancel booking. Please try again.";
+      const message = errorObj?.message || "Failed to cancel booking. Please try again.";
       setCancelError(message);
     } finally {
       setCancelling(false);
@@ -162,7 +163,7 @@ export default function BookingWarning() {
                 // Redirect to clean booking page
                 window.location.href = "/booking";
               }}
-              className="bg-orange-500 hover:bg-orange-400 text-white"
+              className="bg-emerald-600 hover:bg-emerald-500 text-white"
             >
               Done
             </AlertDialogAction>

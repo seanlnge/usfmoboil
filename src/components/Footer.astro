@@ -10,10 +10,10 @@ import { Mail, MapPin, Clock, Phone } from "lucide-react";
       <div class="space-y-4">
         <a href="/" class="flex items-center gap-0 group w-fit">
           <img src="/media/logo.png" alt="Moboil" class="rounded-full w-12 h-12 object-cover group-hover:opacity-80 transition" />
-          <span class="text-xl font-semibold font-header text-orange-400 group-hover:text-orange-300 transition">Moboil</span>
+          <span class="text-xl font-semibold font-header text-emerald-400 group-hover:text-emerald-300 transition">Moboil</span>
         </a>
         <p class="text-sm text-slate-400 leading-relaxed max-w-xs">
-          Mobile oil change service in the Tampa area. We come to your car, wherever it is.
+          Oil changes near campus, built around your schedule. The easiest way to maintain your car.
         </p>
       </div>
 
@@ -21,11 +21,11 @@ import { Mail, MapPin, Clock, Phone } from "lucide-react";
       <div class="space-y-4">
         <h3 class="text-sm font-semibold uppercase tracking-wider text-white">Navigation</h3>
         <ul class="space-y-2 text-sm">
-          <li><a href="/" class="hover:text-orange-400 transition-colors">Home</a></li>
-          <li><a href="/about" class="hover:text-orange-400 transition-colors">About Us</a></li>
-          <li><a href="/maintenance-tips" class="hover:text-orange-400 transition-colors">Maintenance Tips</a></li>
-          <li><a href="/booking" class="hover:text-orange-400 transition-colors">Book Now</a></li>
-          <li><a href="/contact" class="hover:text-orange-400 transition-colors">Contact</a></li>
+          <li><a href="/" class="hover:text-emerald-400 transition-colors">Home</a></li>
+          <li><a href="/about" class="hover:text-emerald-400 transition-colors">About Us</a></li>
+          <li><a href="/maintenance-tips" class="hover:text-emerald-400 transition-colors">Maintenance Tips</a></li>
+          <li><a href="/booking" class="hover:text-emerald-400 transition-colors">Book Now</a></li>
+          <li><a href="/contact" class="hover:text-emerald-400 transition-colors">Contact</a></li>
         </ul>
       </div>
 
@@ -34,16 +34,16 @@ import { Mail, MapPin, Clock, Phone } from "lucide-react";
         <h3 class="text-sm font-semibold uppercase tracking-wider text-white">Contact</h3>
         <ul class="space-y-3 text-sm">
           <li class="flex items-start gap-3">
-            <Mail className="w-4 h-4 mt-0.5 text-orange-400 shrink-0" />
-            <a href="mailto:contact@moboil.org" class="hover:text-white transition-colors">contact@moboil.org</a>
+            <Mail className="w-4 h-4 mt-0.5 text-emerald-400 shrink-0" />
+            <a href="mailto:students@moboil.org" class="hover:text-white transition-colors">students@moboil.org</a>
           </li>
           <li class="flex items-start gap-3">
-            <MapPin className="w-4 h-4 mt-0.5 text-orange-400 shrink-0" />
-            <span>Tampa, FL & surrounding areas</span>
+            <MapPin className="w-4 h-4 mt-0.5 text-emerald-400 shrink-0" />
+            <span>Tampa, FL &mdash; near campus</span>
           </li>
           <li class="flex items-start gap-3">
-            <Clock className="w-4 h-4 mt-0.5 text-orange-400 shrink-0" />
-            <span>Mon - Sat · 8am - 7pm</span>
+            <Clock className="w-4 h-4 mt-0.5 text-emerald-400 shrink-0" />
+            <span>Mon - Sat &middot; 8am - 7pm</span>
           </li>
         </ul>
       </div>
@@ -52,10 +52,10 @@ import { Mail, MapPin, Clock, Phone } from "lucide-react";
        <div class="space-y-4">
         <h3 class="text-sm font-semibold uppercase tracking-wider text-white">Service</h3>
         <p class="text-sm text-slate-400">
-          Fast, reliable, and convenient mobile oil changes at your home or office.
+          Quick, reliable oil changes near campus. Done in under 30 minutes so you can get back to your day.
         </p>
         <div class="pt-2">
-            <a href="/booking" class="inline-block bg-orange-500 hover:bg-orange-600 text-white px-4 py-2 rounded-md text-sm font-semibold transition-colors">
+            <a href="/booking" class="inline-block bg-emerald-600 hover:bg-emerald-500 text-white px-4 py-2 rounded-md text-sm font-semibold transition-colors">
                 Book Appointment
             </a>
         </div>
@@ -66,9 +66,7 @@ import { Mail, MapPin, Clock, Phone } from "lucide-react";
     <!-- Bottom Bar -->
     <div class="mt-12 pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500">
       <p>&copy; {new Date().getFullYear()} Moboil. All rights reserved.</p>
-      <div class="flex gap-6">
-        <span>Built with Astro, React, and Tailwind</span>
-      </div>
+      <p class="text-slate-600 text-center max-w-md">Moboil is an independent service and is not affiliated with, endorsed by, or sponsored by the University of South Florida.</p>
     </div>
   </div>
 </footer>

@@ -46,7 +46,7 @@ export interface BookingData {
     customer?: string;
     admin?: string;
   };
-  [key: string]: any;
+  [key: string]: unknown;
 }
 
 interface SlotsByDate {
@@ -232,9 +232,10 @@ export default function BookingForm() {
       setSubmitted(true);
       setShowAuthPopup(false);
       window?.scrollTo({ top: 0, behavior: "smooth" });
-    } catch (error: any) {
+    } catch (error: unknown) {
+      const firebaseError = error as { code?: string };
       console.error("Error adding document: ", error);
-      if (error.code === 'permission-denied') {
+      if (firebaseError.code === 'permission-denied') {
         setError("Permission denied. Please ensure you are signed in and have the correct permissions.");
       } else {
         setError("An error occurred while submitting your booking. Please try again.");
@@ -245,13 +246,13 @@ export default function BookingForm() {
 
   if (submitted) {
     return (
-      <Card className="max-w-2xl mx-auto border-orange-200 bg-orange-50">
+      <Card className="max-w-2xl mx-auto border-emerald-200 bg-emerald-50">
         <CardHeader className="text-center">
-          <CardTitle className="text-2xl text-orange-600 font-header">
+          <CardTitle className="text-2xl text-emerald-700 font-header">
             Booking Received!
           </CardTitle>
           <CardDescription className="text-base">
-            We'll reach out to confirm your appointment. Thanks for choosing
+            We'll reach out to confirm your appointment and let you know the exact service location. Thanks for choosing
             Moboil!
           </CardDescription>
         </CardHeader>
@@ -272,8 +273,7 @@ export default function BookingForm() {
           Book Your Oil Change
         </CardTitle>
         <CardDescription>
-          Fill out the form below and we'll confirm your appointment via text or
-          email.
+          Fill out the form below and we'll confirm your appointment. We'll also send you the nearby service location — always within 5 minutes of where you live.
         </CardDescription>
       </CardHeader>
       <CardContent>
@@ -485,8 +485,8 @@ export default function BookingForm() {
                                 inline-flex items-center justify-center rounded-full border px-3 py-1.5 text-sm font-medium
                                 whitespace-nowrap transition-colors cursor-pointer
                                 ${selectedSlot === slot.value
-                                  ? "border-orange-500 bg-orange-500 text-white"
-                                  : "border-gray-200 bg-white text-gray-700 hover:border-orange-300 hover:bg-orange-50"
+                                  ? "border-emerald-600 bg-emerald-600 text-white"
+                                  : "border-gray-200 bg-white text-gray-700 hover:border-emerald-300 hover:bg-emerald-50"
                                 }
                               `}
                             >
@@ -504,7 +504,7 @@ export default function BookingForm() {
                     <button
                       type="button"
                       onClick={() => setShowAllSlots(true)}
-                      className="text-sm font-medium text-orange-600 hover:text-orange-500 transition-colors cursor-pointer"
+                      className="text-sm font-medium text-emerald-600 hover:text-emerald-500 transition-colors cursor-pointer"
                     >
                       See more times ({slotsByDate.length - INITIAL_DAY_COUNT} more days)
                     </button>
@@ -522,12 +522,12 @@ export default function BookingForm() {
             <div className="space-y-4">
               <div className="space-y-2">
                 <Label htmlFor="address">
-                  Where will the car be parked?
+                  Where do you live? (We'll send you a nearby service location)
                 </Label>
                 <Input
                   id="address"
                   name="address"
-                  placeholder="1234 Main St, Tampa, FL or parking lot description"
+                  placeholder="Neighborhood, complex name, or cross streets"
                   required
                 />
               </div>
@@ -536,7 +536,7 @@ export default function BookingForm() {
                 <Textarea
                   id="notes"
                   name="notes"
-                  placeholder="Any details we should know — parking spot number, gate code, car color, etc."
+                  placeholder="Any details we should know — car color, preferred contact method, etc."
                   rows={3}
                 />
               </div>
@@ -545,7 +545,7 @@ export default function BookingForm() {
 
           <Button
             type="submit"
-            className="w-full bg-orange-500 text-white hover:bg-orange-400 font-semibold h-11 text-base tracking-wide"
+            className="w-full bg-emerald-600 text-white hover:bg-emerald-500 font-semibold h-11 text-base tracking-wide"
           >
             Submit Booking Request
             <ArrowRight className="w-4 h-4" />
